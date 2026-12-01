@@ -78,10 +78,10 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 ```text
 ├── README.md                              # Grup, veri, çalıştırma, sonuç özeti
 ├── BIL545_Proje2_Beijing_PM25.ipynb       # Kod, çıktılar ve bütün yazılı cevaplar
-└── BIL545_Proje2_Ek_Erken_Tespit.ipynb    # Ek deneme: tez sorusunun küçük bir sınaması
+└── BIL545_Proje2_Ek_Istanbul_Erken_Tespit.ipynb   # Ek deneme: tez sorusunun İstanbul verisiyle küçük bir sınaması
 ```
 
-**Ek deneme (zorunlu değil):** Tez öncülündeki "erken tespit" sorusunu Pekin verisinde küçük ölçekte sınıyor: yalnızca şu an bilinenlerle 1, 6 ve 24 saat sonraki epizot ne kadar tespit edilebilir? Aynı değerlendirme kuralları; karşılaştırma tabanı kalıcılık ("şimdiki durum sürer").
+**Ek deneme (zorunlu değil):** Tez öncülündeki "erken tespit" sorusunu güncel İstanbul verisiyle küçük ölçekte sınıyor: İBB Açık Veri Portalı'nın hava kalitesi servisinden bir istasyonun saatlik ölçümleri (2023–2025) ve Open-Meteo'dan meteoroloji. Yalnızca şu an bilinenlerle 1, 6 ve 24 saat sonraki epizot ne kadar tespit edilebilir? Aynı değerlendirme kuralları; karşılaştırma tabanı kalıcılık ("şimdiki durum sürer").
 
 ---
 
