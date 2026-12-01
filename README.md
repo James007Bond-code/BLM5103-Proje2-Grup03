@@ -76,9 +76,12 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 ## 📁 Dizin yapısı
 
 ```text
-├── README.md                          # Grup, veri, çalıştırma, sonuç özeti
-└── BIL545_Proje2_Beijing_PM25.ipynb   # Kod, çıktılar ve bütün yazılı cevaplar
+├── README.md                              # Grup, veri, çalıştırma, sonuç özeti
+├── BIL545_Proje2_Beijing_PM25.ipynb       # Kod, çıktılar ve bütün yazılı cevaplar
+└── BIL545_Proje2_Ek_Erken_Tespit.ipynb    # Ek deneme: tez sorusunun küçük bir sınaması
 ```
+
+**Ek deneme (zorunlu değil):** Tez öncülündeki "erken tespit" sorusunu Pekin verisinde küçük ölçekte sınıyor: yalnızca şu an bilinenlerle 1, 6 ve 24 saat sonraki epizot ne kadar tespit edilebilir? Aynı değerlendirme kuralları; karşılaştırma tabanı kalıcılık ("şimdiki durum sürer").
 
 ---
 
