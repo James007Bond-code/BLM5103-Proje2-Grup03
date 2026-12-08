@@ -59,7 +59,7 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 
 - Son %20 (14 Ocak – 31 Aralık 2014) dokunulmayan test dönemi; bütün analiz ve seçimler geliştirme verisinde (2010 – Ocak 2014).
 - Geliştirmede `TimeSeriesSplit(n_splits=5, gap=24)`; ölçekleme, kümeleme ve aykırılık modelleri her katta yalnızca eğitim verisiyle kurulur.
-- Ölçütler: F1 (epizot) ve dengeli doğruluk, ortalama ± std.
+- Ölçütler: F1 (epizot) ve dengeli doğruluk, ortalama ± std. Model karşılaştırmalarında eşleştirilmiş blok bootstrap testi (haftalık bloklar, %95 güven aralığı ve p).
 
 ---
 
@@ -67,9 +67,10 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 
 - **Proje 1'den düzeltme:** `year` ve `day` sütunları çıkarıldı (F1 0,726 → 0,730). Model: rastgele orman (100 ağaç, `max_depth = 10`). **Test (2014): F1 0,753, dengeli doğruluk 0,737.**
 - **Kümeleme:** Hava verisi kararlı **üç hava tipine** ayrılıyor (kararlılık ARI 0,98; Hopkins 0,85, sütunlar karıştırılınca 0,64). Hedef kümelemeye girmediği hâlde epizot oranı tipler arasında **%19** (soğuk-kuru kuzeybatı havası) ile **%58** (soğuk-durgun kış havası) arasında değişiyor: kışın kirliliği soğuk değil durgunluk belirliyor. DBSCAN küme bulamıyor; hava uzayı sürekli.
-- **Aykırı gözlem:** Isolation Forest ve LOF farklı aykırılık türleri buluyor (Spearman ρ = 0,36). En aykırı saatler çoğunlukla aşırı hava olayları (Ocak 2013 soğuk dalgası, uzun yağışlı fırtınalar) ve bunlarda kirlilik düşük: gerçek ama olağandışı kayıtlar. Bir saatte çiy noktası sıcaklıktan yüksek (olası ölçüm hatası). Aykırıları sızıntısız biçimde eğitimden çıkarmak F1'i en fazla +0,011 artırdı (%2 çıkarıldığında; 0,730 → 0,741); bu fark katlar arası sapmanın (≈ 0,05) içinde kaldığından model değiştirilmedi.
+- **Aykırı gözlem:** Isolation Forest ve LOF farklı aykırılık türleri buluyor (Spearman ρ = 0,36). En aykırı saatler çoğunlukla aşırı hava olayları (Ocak 2013 soğuk dalgası, uzun yağışlı fırtınalar) ve bunlarda kirlilik düşük: gerçek ama olağandışı kayıtlar. Bir saatte çiy noktası sıcaklıktan yüksek (olası ölçüm hatası). En aykırı %2'yi sızıntısız biçimde eğitimden çıkarmak F1'i 0,730'dan 0,741'e çıkardı; eşleştirilmiş blok bootstrap bu küçük farkı anlamlı buldu (p < 0,001). Çıkarılan saatler gerçek hava olayları olduğu için model değiştirilmedi, sonraki adım olarak not edildi.
 - **Alt grup analizi:** Model kışın iyi (F1 0,83), yazın zayıf (F1 0,66, yanlış alarm %52). Yazın sorunu **dağılım kayması**: yaz epizot oranı geliştirmede %54, 2014'te %38. Kuzeybatı rüzgârında epizotların yalnızca %65'i yakalanıyor; durgun havada yanlış alarm %70.
-- **Ek paket 1:** Küme bilgisi öznitelik olarak eklenince F1 0,730 → 0,742 ve katlar arası std 0,057 → 0,037; fark std içinde. Kümeye göre ayrı modeller katkı sağlamıyor.
+- **Ek paket 1:** Küme bilgisi öznitelik olarak eklenince F1 0,730 → 0,742 ve katlar arası std 0,057 → 0,037; eşleştirilmiş testte sınırda (p = 0,058). Kümeye göre ayrı modeller katkı sağlamıyor.
+- **Proje 1 geri bildirimi:** Kodlama karşılaştırması aynı işlem hattıyla yinelendi (sızıntının etkisi +0,006, p = 0,026); budama eğrisi ortalama ± std ile çizildi; bütün model karşılaştırmalarına eşleştirilmiş blok bootstrap testi eklendi (Bölüm 1.3 ve Bölüm 1'in başındaki tablo).
 
 ---
 
