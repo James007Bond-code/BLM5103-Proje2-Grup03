@@ -79,11 +79,10 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 ```text
 ├── README.md                              # Grup, veri, çalıştırma, sonuç özeti
 ├── BIL545_Proje2_Beijing_PM25.ipynb       # Kod, çıktılar ve bütün yazılı cevaplar
-├── BIL545_Proje2_Ek_Istanbul_Erken_Tespit.ipynb   # Ek deneme: tez sorusunun İstanbul verisiyle küçük bir sınaması
-└── veri/uskudar_mthm_pm10_saatlik.csv            # Ek denemenin verisi: Üsküdar-MTHM, saatlik PM10
+└── BIL545_Proje2_Ek_Istanbul_Erken_Tespit.ipynb   # Ek deneme: tez sorusunun İstanbul verisiyle küçük bir sınaması
 ```
 
-**Ek deneme (zorunlu değil):** Tez öncülündeki "erken tespit" sorusunu güncel İstanbul verisiyle küçük ölçekte sınıyor: Ulusal Hava Kalitesi İzleme Ağı'nın İstanbul – Üsküdar-MTHM istasyonundan saatlik PM10 ölçümleri (Ocak 2024 – Aralık 2026, sim.csb.gov.tr) ve Open-Meteo'dan (ERA5) meteoroloji. Epizot: PM10 > 50 µg/m³ (Türk mevzuatındaki günlük sınır değer). Yalnızca şu an bilinenlerle 1, 6 ve 24 saat sonraki epizot ne kadar tespit edilebilir? Aynı değerlendirme kuralları; karşılaştırma tabanı kalıcılık ("şimdiki durum sürer").
+**Ek deneme (zorunlu değil):** Tez öncülündeki "erken tespit" sorusunu güncel İstanbul verisiyle küçük ölçekte sınıyor: Ulusal Hava Kalitesi İzleme Ağı'nın İstanbul – Üsküdar-MTHM istasyonundan saatlik PM10 ölçümleri (Ocak 2024 – Aralık 2026, sim.csb.gov.tr; veri depoda tutulmuyor, defter grubun herkese açık [Drive klasöründen](https://drive.google.com/drive/folders/1lq4Qwz9TKsAwrk2U-3qGr7r4ycTQj0jQ) indiriyor) ve Open-Meteo'dan (ERA5) meteoroloji. Epizot: PM10 > 50 µg/m³ (Türk mevzuatındaki günlük sınır değer). Yalnızca şu an bilinenlerle 1, 6 ve 24 saat sonraki epizot ne kadar tespit edilebilir? Aynı değerlendirme kuralları; karşılaştırma tabanı kalıcılık ("şimdiki durum sürer").
 
 ---
 
