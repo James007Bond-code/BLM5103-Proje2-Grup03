@@ -27,12 +27,12 @@
 
 **Grup adı:** Grup 03 · **İletişim sorumlusu:** Süleyman Balsak
 
-| Öğrenci adı soyadı | Öğrenci no | Sorumlu olduğu alt başlıklar |
-| :--- | :--- | :--- |
-| **Süleyman Balsak** | 254312022 | Proje 1'den devralınanlar ve düzeltmeler · **Bölüm 1:** kümeleme eğilimi (Hopkins), ölçeklemenin etkisi, k seçimi (dirsek ve kararlılık), KMeans / Gauss karışımı / DBSCAN, küme profilleri |
-| **Seda Erten** | 254312008 | **Bölüm 2:** Isolation Forest ve LOF, iki sıralamanın uyumu, en aykırı 20 kayıt, aykırıların modele etkisi |
-| **İlkin Urcan** | 244329078 | **Bölüm 3:** mevsime, saat dilimine ve rüzgâr yönüne göre alt grup analizi; hataların nedenleri; model kartı |
-| **Aslıhan Semiz Varlı** | 254329024 | **Ek paket 1:** kümelere göre hata analizi, küme bilgisinin sızıntısız öznitelik olarak eklenmesi, kümeye göre ayrı modeller · tez ve araştırma yönleri |
+| Öğrenci adı soyadı | Öğrenci no | Sorumlu olduğu alt başlıklar | Sunum videosunda anlattığı |
+| :--- | :--- | :--- | :--- |
+| **Süleyman Balsak** | 254312022 | **Ortak bölüm:** Proje 1'den devralınanlar ve düzeltmeler (1, 1.1–1.3) · **Bölüm 1:** kümeleme eğilimi (Hopkins), ölçeklemenin etkisi, k seçimi (dirsek, siluet, kararlılık), KMeans / Gauss karışımı / DBSCAN, küme profilleri | 1.3 Geri bildirim düzeltmeleri · Bölüm 1 · Kümeleme |
+| **Seda Erten** | 254312008 | **Bölüm 2:** Isolation Forest ve LOF, iki sıralamanın uyumu, en aykırı 20 kayıt, aykırıların modele etkisi | Bölüm 2 · Aykırı gözlem |
+| **İlkin Urcan** | 244329078 | **Bölüm 3:** mevsime, saat dilimine ve rüzgâr yönüne göre alt grup analizi; hataların nedenleri · **Ortak bölüm:** model kartı, sonuç ve sınırlılıklar | Bölüm 3 · Alt grup analizi · model kartı |
+| **Aslıhan Semiz Varlı** | 254329024 | **Ek paket 1:** kümelere göre hata analizi, küme bilgisinin sızıntısız öznitelik olarak eklenmesi, kümeye göre ayrı modeller · **Ortak bölüm:** tez ve araştırma yönleri | Ek paket 1 · Kümeler ve sınıflandırma · tez yönleri |
 
 Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedir.
 
@@ -49,8 +49,8 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 
 ## ▶️ Defterin çalıştırılması
 
-1. `BIL545_Proje2_Beijing_PM25.ipynb` dosyasını Google Colab'da açın.
-2. **Çalışma zamanı → Tümünü çalıştır.** Ek paket kurulumu gerekmez; Colab ücretsiz katmanında yaklaşık 1–2 dakika sürer.
+1. `proje2/BIL545_Proje2_Beijing_PM25.ipynb` dosyasını Google Colab'da açın (Colab → Dosya → Not defteri aç → GitHub).
+2. **Çalışma zamanı → Tümünü çalıştır.** Ek paket kurulumu gerekmez; Colab ücretsiz katmanında yaklaşık 3–4 dakika sürer.
 3. Tohum `SEED = 42`; sonuçlar her çalıştırmada aynıdır.
 
 ---
@@ -78,8 +78,9 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 
 ```text
 ├── README.md                              # Grup, veri, çalıştırma, sonuç özeti
-├── BIL545_Proje2_Beijing_PM25.ipynb       # Kod, çıktılar ve bütün yazılı cevaplar
-└── BIL545_Proje2_Ek_Istanbul_Erken_Tespit.ipynb   # Ek deneme: tez sorusunun İstanbul verisiyle küçük bir sınaması
+└── proje2/
+    ├── BIL545_Proje2_Beijing_PM25.ipynb              # Teslim defteri: kod, çıktılar ve bütün yazılı cevaplar
+    └── BIL545_Proje2_Ek_Istanbul_Erken_Tespit.ipynb  # Ek deneme: tez sorusunun İstanbul verisiyle küçük bir sınaması
 ```
 
 **Ek deneme (zorunlu değil):** Tez öncülündeki "erken tespit" sorusunu güncel İstanbul verisiyle küçük ölçekte sınıyor: Ulusal Hava Kalitesi İzleme Ağı'nın İstanbul – Üsküdar-MTHM istasyonundan saatlik PM10 ölçümleri (Ocak 2024 – Aralık 2026, sim.csb.gov.tr; veri depoda tutulmuyor, defter grubun herkese açık [Drive klasöründen](https://drive.google.com/drive/folders/1lq4Qwz9TKsAwrk2U-3qGr7r4ycTQj0jQ) indiriyor) ve Open-Meteo'dan (ERA5) meteoroloji. Epizot: PM10 > 50 µg/m³ (Türk mevzuatındaki günlük sınır değer). Yalnızca şu an bilinenlerle 1, 6 ve 24 saat sonraki epizot ne kadar tespit edilebilir? Aynı değerlendirme kuralları; karşılaştırma tabanı kalıcılık ("şimdiki durum sürer").
