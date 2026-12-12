@@ -77,13 +77,15 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 ## 📁 Dizin yapısı
 
 ```text
-├── README.md                              # Grup, veri, çalıştırma, sonuç özeti
-└── proje2/
-    ├── BIL545_Proje2_Beijing_PM25.ipynb              # Teslim defteri: kod, çıktılar ve bütün yazılı cevaplar
-    └── BIL545_Proje2_Ek_Istanbul_Erken_Tespit.ipynb  # Ek deneme: tez sorusunun İstanbul verisiyle küçük bir sınaması
+├── README.md                                        # Grup, veri, çalıştırma, sonuç özeti
+├── proje2/
+│   └── BIL545_Proje2_Beijing_PM25.ipynb             # TESLİM DEFTERİ: kod, çıktılar ve bütün yazılı cevaplar
+└── ek_proje_istanbul/                               # Ek proje (zorunlu değil, Proje 2 tesliminin parçası değil)
+    ├── README.md
+    └── BIL545_Ek_Proje_Istanbul_Erken_Tespit.ipynb
 ```
 
-**Ek deneme (zorunlu değil):** Tez öncülündeki "erken tespit" sorusunu güncel İstanbul verisiyle küçük ölçekte sınıyor: Ulusal Hava Kalitesi İzleme Ağı'nın İstanbul – Üsküdar-MTHM istasyonundan saatlik PM10 ölçümleri (Ocak 2024 – Aralık 2026, sim.csb.gov.tr; veri depoda tutulmuyor, defter grubun herkese açık [Drive klasöründen](https://drive.google.com/drive/folders/1lq4Qwz9TKsAwrk2U-3qGr7r4ycTQj0jQ) indiriyor) ve Open-Meteo'dan (ERA5) meteoroloji. Epizot: PM10 > 50 µg/m³ (Türk mevzuatındaki günlük sınır değer). Yalnızca şu an bilinenlerle 1, 6 ve 24 saat sonraki epizot ne kadar tespit edilebilir? Aynı değerlendirme kuralları; karşılaştırma tabanı kalıcılık ("şimdiki durum sürer").
+**Ek proje · İstanbul verisi (zorunlu değil):** Proje 2'nin teslim defteri yalnızca `proje2/` klasöründeki defterdir. `ek_proje_istanbul/` klasöründe, tez öncülündeki "erken tespit" sorusunu güncel İstanbul verisiyle (Üsküdar-MTHM, saatlik PM10, 2024–2026) küçük ölçekte sınayan ayrı bir ek proje, kendi README'si ve sunumu var. Ayrıntılar o klasörün README'sinde.
 
 ---
 
