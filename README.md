@@ -10,7 +10,12 @@
 
 ## 🎥 Proje sunum videoları
 
-🎥 **Sunum videosu (Google Drive):** [videoyu izlemek için tıklayın](https://drive.google.com/file/d/1tDE3vfvijg-r0Ofsf8TJv3Tj52Hwl9g0/view?usp=sharing)
+| Öğrenci | Video (Google Drive) |
+|---|---|
+| Süleyman Balsak (254312022) | [izle](https://drive.google.com/file/d/1tDE3vfvijg-r0Ofsf8TJv3Tj52Hwl9g0/view?usp=sharing) |
+| Seda Erten (254312008) | _(bağlantı eklenecek)_ |
+| İlkin Urcan (244329078) | _(bağlantı eklenecek)_ |
+| Aslıhan Semiz Varlı (254329024) | _(bağlantı eklenecek)_ |
 
 | Sıra | Üye | Anlattığı bölüm | Klasördeki dosya |
 | :--- | :--- | :--- | :--- |
