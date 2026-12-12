@@ -10,19 +10,12 @@
 
 ## 🎥 Proje sunum videoları
 
-| Öğrenci | Video (Google Drive) |
-|---|---|
-| Süleyman Balsak (254312022) | [izle](https://drive.google.com/file/d/1tDE3vfvijg-r0Ofsf8TJv3Tj52Hwl9g0/view?usp=sharing) |
-| Seda Erten (254312008) | _(bağlantı eklenecek)_ |
-| İlkin Urcan (244329078) | _(bağlantı eklenecek)_ |
-| Aslıhan Semiz Varlı (254329024) | _(bağlantı eklenecek)_ |
-
-| Sıra | Üye | Anlattığı bölüm | Klasördeki dosya |
+| Sıra | Üye | Anlattığı bölüm | Video (Google Drive) |
 | :--- | :--- | :--- | :--- |
-| 1 | Süleyman Balsak | Bölüm 1 · Kümeleme | `P2_Bolum1_Suleyman_Balsak.mp4` |
-| 2 | Seda Erten | Bölüm 2 · Aykırı gözlem | `P2_Bolum2_Seda_Erten.mp4` |
-| 3 | İlkin Urcan | Bölüm 3 · Alt grup analizi | `P2_Bolum3_Ilkin_Urcan.mp4` |
-| 4 | Aslıhan Semiz Varlı | Ek paket 1 · Kümeler ve sınıflandırma | `P2_EkPaket1_Aslihan_Semiz_Varli.mp4` |
+| 1 | Süleyman Balsak | Bölüm 1 · Kümeleme | [izle](https://drive.google.com/file/d/1tDE3vfvijg-r0Ofsf8TJv3Tj52Hwl9g0/view?usp=sharing) |
+| 2 | Seda Erten | Bölüm 2 · Aykırı gözlem | _(bağlantı eklenecek)_ |
+| 3 | İlkin Urcan | Bölüm 3 · Alt grup analizi | _(bağlantı eklenecek)_ |
+| 4 | Aslıhan Semiz Varlı | Ek paket 1 · Kümeler ve sınıflandırma | _(bağlantı eklenecek)_ |
 
 *(Videolar sırayla izlenmelidir. Erişim izni: "Bağlantıya sahip olan herkes görüntüleyebilir".)*
 
