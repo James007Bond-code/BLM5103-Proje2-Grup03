@@ -80,7 +80,8 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 │   └── BIL545_Proje2_Beijing_PM25.ipynb             # TESLİM DEFTERİ: kod, çıktılar ve bütün yazılı cevaplar
 └── ek_proje_istanbul/                               # Ek proje (zorunlu değil, Proje 2 tesliminin parçası değil)
     ├── README.md
-    └── BIL545_Ek_Proje_Istanbul_Erken_Tespit.ipynb
+    ├── BIL545_Ek_Proje_Istanbul_Erken_Tespit.ipynb
+    └── BIL545_Ek_Proje_Istanbul_Sunum.pdf
 ```
 
 **Ek proje · İstanbul verisi (zorunlu değil):** Proje 2'nin teslim defteri yalnızca `proje2/` klasöründeki defterdir. `ek_proje_istanbul/` klasöründe, tez öncülündeki "erken tespit" sorusunu güncel İstanbul verisiyle (Üsküdar-MTHM, saatlik PM10, 2024–2026) küçük ölçekte sınayan ayrı bir ek proje, kendi README'si ve sunumu var. Ayrıntılar o klasörün README'sinde.

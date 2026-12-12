@@ -31,7 +31,7 @@ Proje 2'deki tez öncülü İstanbul gibi yerel bir şehrin açık hava kalitesi
 - Sınırlılıklar: tek istasyon, tek test dönemi, büyük std, meteoroloji yeniden analiz.
 
 ## Sunum
-Ek projenin sunumu bu klasörde (PDF).
+[`BIL545_Ek_Proje_Istanbul_Sunum.pdf`](BIL545_Ek_Proje_Istanbul_Sunum.pdf) · 5 slayt.
 
 ## Yapay zekâ beyanı
 Bu ek projede Claude (Anthropic), grubun yönlendirmesiyle kodlama ve yazım asistanı olarak kullanılmıştır; veri grup tarafından indirildi, defter grup tarafından çalıştırıldı ve kontrol edildi.
