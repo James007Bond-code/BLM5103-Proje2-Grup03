@@ -10,7 +10,7 @@
 
 ## 🎥 Proje sunum videoları
 
-📁 **Bütün videolar (Google Drive klasörü):** _(bağlantı eklenecek)_
+🎥 **Sunum videosu (Google Drive):** [videoyu izlemek için tıklayın](https://drive.google.com/file/d/1tDE3vfvijg-r0Ofsf8TJv3Tj52Hwl9g0/view?usp=sharing)
 
 | Sıra | Üye | Anlattığı bölüm | Klasördeki dosya |
 | :--- | :--- | :--- | :--- |
