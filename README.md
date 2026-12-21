@@ -10,6 +10,8 @@
 
 ## 🎥 Proje sunum videoları
 
+🖥️ **Sunum slaytları:** [`proje2/BIL545_Proje2_Sunum.pdf`](proje2/BIL545_Proje2_Sunum.pdf)
+
 📁 **Bütün videolar (Google Drive klasörü):** [proje-2 videolar](https://drive.google.com/drive/folders/13BUZSY0A2JR06T3SJZDzims3DZgM4H28)
 
 | Sıra | Üye | Anlattığı bölüm | Video (Google Drive) |
@@ -79,7 +81,8 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 ```text
 ├── README.md                                        # Grup, veri, çalıştırma, sonuç özeti
 ├── proje2/
-│   └── BIL545_Proje2_Beijing_PM25.ipynb             # TESLİM DEFTERİ: kod, çıktılar ve bütün yazılı cevaplar
+│   ├── BIL545_Proje2_Beijing_PM25.ipynb             # TESLİM DEFTERİ: kod, çıktılar ve bütün yazılı cevaplar
+│   └── BIL545_Proje2_Sunum.pdf                       # Sunum slaytları (23 slayt)
 └── ek_proje_istanbul/                               # Ek proje (zorunlu değil, Proje 2 tesliminin parçası değil)
     ├── README.md
     ├── BIL545_Ek_Proje_Istanbul_Erken_Tespit.ipynb
