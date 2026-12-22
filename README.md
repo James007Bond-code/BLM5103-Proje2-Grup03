@@ -76,10 +76,27 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 
 ---
 
+## 🪪 Model kartı
+
+*Defterin sonundaki model kartıyla aynıdır; bütün sayılar defterdeki çıktılardan alınmıştır.*
+| | |
+|---|---|
+| **Model** | Rastgele orman (`RandomForestClassifier`, 100 ağaç, `max_depth = 10`, `random_state = 42`), ön işlemeyle tek bir `Pipeline` içinde (sayısal: medyanla doldurma + standartlaştırma; rüzgâr yönü: bire-bir kodlama). |
+| **Amaç** | Pekin'de bir saatin, aynı saatin hava koşullarına göre kirlilik epizodu (PM2.5 > 75 µg/m³) olup olmadığını *anlık* olarak tespit etmek. Bir araştırma ve ders projesidir. |
+| **Girdiler** | Ay, saat, çiy noktası, sıcaklık, basınç, rüzgâr yönü, birikimli rüzgâr hızı, birikimli kar ve yağmur saatleri. (`year` ve `day` 1.2'de çıkarıldı.) |
+| **Eğitim verisi** | UCI Beijing PM2.5 (Liang vd., 2015), 2 Ocak 2010 – 14 Ocak 2014, 33.405 saat. PM2.5: ABD Büyükelçiliği istasyonu; meteoroloji: Pekin Başkent Havalimanı. |
+| **Değerlendirme** | Geliştirmede `TimeSeriesSplit(5, gap=24)`: F1 0,730 ± 0,057, dengeli doğruluk 0,729 ± 0,028. Dokunulmayan test (14 Ocak – 31 Aralık 2014, 8.352 saat, bir kez): **F1 0,753, dengeli doğruluk 0,737, doğruluk 0,732**; 1.645 yanlış alarm, 591 kaçırılan epizot. |
+| **Alt gruplar** | CV test katlarında (kat ort. ± std): yazın yanlış alarm 0,625 ± 0,025, kışın duyarlılık 0,665 ± 0,121; kuzeybatı rüzgârında duyarlılık 0,546 ± 0,139 (F1 0,607), durgun rüzgârda yanlış alarm 0,613 ± 0,136; kuzeybatılı soğuk-kuru hava kümesinde F1 0,478 ± 0,105 (kümeler her katta yalnız eğitim verisiyle). 2014 testinde yön aynı: yaz F1 0,664 (yanlış alarm %52), kuzeybatı duyarlılığı %65, durgun rüzgârda yanlış alarm %70. |
+| **Sınırlılıklar** | Hedef bir vekil: tek istasyon, saatlik değere uygulanmış 24 saatlik bir eşik. Zamanla kayma var (2014 yazında epizot oranı %54'ten %38'e düştü); yazın zaten yüksek olan yanlış alarm, taban oranı düşünce F1'i daha çok düşürüyor. Emisyon bilgisi yok; model yalnızca meteorolojiyi görüyor. Tek bir şehir ve 2010–2014 dönemi. |
+| **Uygun olmayan kullanımlar** | Erken uyarı (model geleceği tahmin etmez, aynı saatin havasını kullanır); başka bir şehre ya da döneme yeniden eğitim ve doğrulama yapılmadan aktarılması; tek başına sağlık ya da politika kararı dayanağı olarak kullanılması; olasılık gibi yorumlanması (çıktı kalibre edilmedi). |
+
+---
+
 ## 📁 Dizin yapısı
 
 ```text
 ├── README.md                                        # Grup, veri, çalıştırma, sonuç özeti
+├── requirements.txt                                 # Kütüphane sürümleri (defterin ilk hücresindeki çıktıyla aynı)
 ├── proje2/
 │   ├── BIL545_Proje2_Beijing_PM25.ipynb             # TESLİM DEFTERİ: kod, çıktılar ve bütün yazılı cevaplar
 │   └── BIL545_Proje2_Sunum.pdf                       # Sunum slaytları (23 slayt)
@@ -90,6 +107,17 @@ Ayrıntılı katkı beyanı defterin sonundaki **Katkı beyanı** bölümündedi
 ```
 
 **Ek proje · İstanbul verisi (zorunlu değil):** Proje 2'nin teslim defteri yalnızca `proje2/` klasöründeki defterdir. `ek_proje_istanbul/` klasöründe, tez öncülündeki "erken tespit" sorusunu güncel İstanbul verisiyle (Üsküdar-MTHM, saatlik PM10, 2024–2026) küçük ölçekte sınayan ayrı bir ek proje, kendi README'si ve sunumu var. Ayrıntılar o klasörün README'sinde.
+
+---
+
+## 📚 Kaynaklar
+- Ben-Hur, A., Elisseeff, A. ve Guyon, I. (2002). A stability based method for discovering structure in clustered data. *Pacific Symposium on Biocomputing*, 7, 6–17.
+- Liu, F. T., Ting, K. M. ve Zhou, Z.-H. (2008). Isolation forest. *Proceedings of the IEEE International Conference on Data Mining (ICDM)*, 413–422.
+- Mehrabi, N., Morstatter, F., Saxena, N., Lerman, K. ve Galstyan, A. (2021). A survey on bias and fairness in machine learning. *ACM Computing Surveys*, 54(6), 1–35.
+- Liang, X. vd. (2015). Assessing Beijing's PM2.5 pollution: severity, weather impact, APEC and winter heating. *Proceedings of the Royal Society A*, 471, 20150257.
+- Breunig, M. M., Kriegel, H.-P., Ng, R. T. ve Sander, J. (2000). LOF: identifying density-based local outliers. *Proceedings of the ACM SIGMOD International Conference on Management of Data*, 93–104.
+- Künsch, H. R. (1989). The jackknife and the bootstrap for general stationary observations. *The Annals of Statistics*, 17(3), 1217–1241. (Eşleştirilmiş testte kullanılan blok bootstrap.)
+- Mitchell, M. vd. (2019). Model cards for model reporting. *Proceedings of the Conference on Fairness, Accountability, and Transparency (FAT\*)*, 220–229. (Model kartının biçimi.)
 
 ---
 
